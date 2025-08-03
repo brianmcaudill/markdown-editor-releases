@@ -1,0 +1,48 @@
+# Release files (we'll upload these via GitHub Releases, not commit them)
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+*.zip
+*.tar.gz
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Node modules (if we add any tooling later)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+out/
+
+# Documentation build
+docs/_build/
+*.pdf
+
+# Secrets and configs
+.env
+.env.local
+*.key
+*.pem
+*.p12
+*.pfx
